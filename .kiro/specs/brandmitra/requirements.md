@@ -5,9 +5,9 @@
 **Project Name:** BrandMitra  
 **Tagline:** "Your complete marketing team, one voice note away"  
 **Track:** AI for Media, Content & Digital Experiences (Student Track 5)  
-**Team:** 2 third-year Computer Science Engineering students  
+**Team:** Suvidh Jain and Aditi Saxena  
 **Build Timeline:** 9 days  
-**University Context:** Built as part of AWS AI for Bharat Hackathon 2024  
+**University Context:** Built as part of AWS AI for Bharat Hackathon 2026  
 
 **Core Innovation:** BrandMitra is a WhatsApp-based AI marketing agent that transforms raw product photos into professional marketing content through conversational AI. Unlike generic AI image generators that create fake products, BrandMitra preserves the user's REAL product photograph and only replaces the background using AI inpainting — maintaining customer trust while achieving professional-grade results. This "reality-preserving AI" approach solves the fundamental trust problem in India's relationship-based commerce.
 
