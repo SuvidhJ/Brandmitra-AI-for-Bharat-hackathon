@@ -3,8 +3,8 @@
 **Tagline:** "Your complete marketing team, one voice note away"
 
 **Track:** AI for Media, Content & Digital Experiences (Student Track 5)  
-**Hackathon:** AWS AI for Bharat Hackathon 2024  
-**Team:** 2 third-year Computer Science Engineering students  
+**Hackathon:** AWS AI for Bharat Hackathon 2026  
+**Team:** Aditi Saxena and Suvidh Jain  
 **Build Timeline:** 9 days
 
 ---
